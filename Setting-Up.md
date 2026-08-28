@@ -93,6 +93,6 @@ The instructions for each distro are fairly similar. Follow the instructions at 
 4. Add the toolchain to `PATH`:
 
    ```bash
-   echo "export PATH=/opt/arm-none-eabi-toolchain/bin:$PATH" >> ~/.bashrc
+   echo 'export PATH=/opt/arm-none-eabi-toolchain/bin:$PATH' >> ~/.bashrc
    export PATH=/opt/arm-none-eabi-toolchain/bin:$PATH
    ```
