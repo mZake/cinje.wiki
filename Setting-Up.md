@@ -71,76 +71,28 @@ Follow the instructions [here](https://learn.microsoft.com/windows/wsl/install).
 
 The instructions for each distro are fairly similar. Follow the instructions at [Setting up Ubuntu/Debian-based Linux Distros](#setting-up-ubuntudebian-based-linux-distros), adapting the commands and packages to your distro's native package manager.
 
-## Setting up devkitPro
+## Installing Arm GNU Toolchain
 
-Run the following commands to set the environment variables for devkitPro:
+### Installing Arm GNU Toolchain on Linux
 
-```bash
-export DEVKITPRO=/opt/devkitpro
-export DEVKITARM=/opt/devkitpro/devkitARM
-echo "export DEVKITPRO=$DEVKITPRO" >> ~/.bashrc
-echo "export DEVKITARM=$DEVKITARM" >> ~/.bashrc
-```
+1. Access the download page [here](https://gitlab.arm.com/tooling/gnu-toolchains-for-arm/-/tree/releases/15.3.rel1?ref_type=heads) and go to the **Linux hosted toolchains** section. If your machine's architecture is x86-64, open **x86_64 Linux hosted cross toolchains**, right-click the file `arm-gnu-toolchain-15.3.rel1-x86_64-arm-none-eabi.tar.xz` and select **Copy Link/URL**. Otherwise, if your machine's architecture is AArch64 (Arm64), open **aarch64 Linux hosted cross toolchains**, right-click the file `arm-gnu-toolchain-15.3.rel1-aarch64-arm-none-eabi.tar.xz` and select **Copy Link/URL**.
 
-### Ubuntu/Debian-based Linux Distros
-
-1. Install devkitPro Pacman:
+2. Download the file, replacing `<URL>` with the link you just copied:
 
    ```bash
-   wget -U "dkp-apt" https://apt.devkitpro.org/install-devkitpro-pacman
-   chmod +x ./install-devkitpro-pacman
-   sudo ./install-devkitpro-pacman
+   curl -LO <URL>
    ```
 
-2. Sync the database:
+3. Extract the file and move the extracted content to the specified directory:
 
    ```bash
-   sudo dkp-pacman -Syu
+   tar -xf arm-gnu-toolchain-15.3.rel1*.tar.xz
+   sudo mv arm-gnu-toolchain-15.3.rel1* /opt/arm-none-eabi-toolchain
    ```
 
-3. Install devkitARM:
+4. Add the toolchain to `PATH`:
 
    ```bash
-   sudo dkp-pacman -S devkitARM
-   ```
-
-### MSYS2 and Other Linux Distros
-
-If your system doesn't already have the `pacman` package installed, install it and run `pacman-key --init` to initialize Pacman keyring. MSYS2 users can ignore this.
-
-1. Import the key used to validate devkitPro packages:
-
-   ```bash
-   sudo pacman-key --recv BC26F752D25B92CE272E0F44F7FD5492264BB9D0 --keyserver keyserver.ubuntu.com
-   sudo pacman-key --lsign BC26F752D25B92CE272E0F44F7FD5492264BB9D0
-   ```
-
-2. Install devkitPro keyring:
-
-   ```bash
-   sudo pacman -U https://pkg.devkitpro.org/devkitpro-keyring.pkg.tar.zst
-   ```
-
-3. Add devkitPro repositories:
-
-   ```bash
-   sudo tee -a /etc/pacman.conf <<EOF
-   [dkp-libs]
-   Server = https://pkg.devkitpro.org/packages
-   
-   [dkp-windows]
-   Server = https://pkg.devkitpro.org/packages/windows/$arch/
-   EOF
-   ```
-
-4. Sync the database:
-
-   ```bash
-   sudo pacman -Syu
-   ```
-
-5. Install devkitARM:
-
-   ```
-   sudo pacman -S devkitARM
+   echo "export PATH=/opt/arm-none-eabi-toolchain/bin:$PATH" >> ~/.bashrc
+   export PATH=/opt/arm-none-eabi-toolchain/bin:$PATH
    ```
