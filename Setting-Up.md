@@ -9,6 +9,9 @@
 - [Linux](#linux)
   - [Setting up Ubuntu/Debian-based Linux Distros](#setting-up-ubuntudebian-based-linux-distros)
   - [Setting up Other Linux Distros](#setting-up-other-linux-distros)
+- [Setting up devkitPro](#setting-up-devkitpro)
+  - [Ubuntu/Debian-based Linux Distros](#ubuntudebian-based-linux-distros)
+  - [MSYS2 and Other Linux Distros](#msys2-and-other-linux-distros)
 
 ## Windows (MSYS2)
 
@@ -68,7 +71,7 @@ Follow the instructions [here](https://learn.microsoft.com/windows/wsl/install).
 
 The instructions for each distro are fairly similar. Follow the instructions at [Setting up Ubuntu/Debian-based Linux Distros](#setting-up-ubuntudebian-based-linux-distros), adapting the commands and packages to your distro's native package manager.
 
-## Setting up devkitPro Pacman
+## Setting up devkitPro
 
 Run the following commands to set the environment variables for devkitPro:
 
