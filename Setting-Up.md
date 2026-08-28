@@ -35,7 +35,7 @@ Install MSYS2 following the installation instructions [here](https://www.msys2.o
    pacman -S ninja git mingw-w64-x86_64-gcc mingw-w64-x86_64-python mingw-w64-x86_64-pkgconf mingw-w64-x86_64-libpng
    ```
 
-3. Proceed to [Setting up devkitPro Pacman](#setting-up-devkitpro-pacman).
+3. Proceed to [Setting up devkitPro](#setting-up-devkitpro).
 
 ## Windows (WSL2)
 
@@ -65,7 +65,7 @@ Follow the instructions [here](https://learn.microsoft.com/windows/wsl/install).
    sudo apt install git gcc g++ ninja-build python3 pkg-config libpng-dev
    ```
 
-3. Proceed to [Setting up devkitPro Pacman](#setting-up-devkitpro-pacman).
+3. Proceed to [Setting up devkitPro](#setting-up-devkitpro).
 
 ### Setting up Other Linux Distros
 
