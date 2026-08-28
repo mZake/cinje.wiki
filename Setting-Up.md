@@ -87,7 +87,7 @@ The instructions for each distro are fairly similar. Follow the instructions at 
 
    ```bash
    tar -xf arm-gnu-toolchain-15.3.rel1*.tar.xz
-   sudo mv arm-gnu-toolchain-15.3.rel1* /opt/arm-none-eabi-toolchain
+   sudo mv arm-gnu-toolchain-15.3.rel1*/ /opt/arm-none-eabi-toolchain/
    ```
 
 4. Add the toolchain to `PATH`:
