@@ -75,15 +75,15 @@ The instructions for each distro are fairly similar. Follow the instructions at 
 
 ### Installing Arm GNU Toolchain on Linux
 
-1. Access the download page [here](https://gitlab.arm.com/tooling/gnu-toolchains-for-arm/-/tree/releases/15.3.rel1?ref_type=heads) and go to the **Linux hosted toolchains** section. If your machine's architecture is x86-64, open **x86_64 Linux hosted cross toolchains**, right-click the file `arm-gnu-toolchain-15.3.rel1-x86_64-arm-none-eabi.tar.xz` and select **Copy Link/URL**. Otherwise, if your machine's architecture is AArch64 (Arm64), open **aarch64 Linux hosted cross toolchains**, right-click the file `arm-gnu-toolchain-15.3.rel1-aarch64-arm-none-eabi.tar.xz` and select **Copy Link/URL**.
+1. Access the download page [here](https://gitlab.arm.com/tooling/gnu-toolchains-for-arm/-/tree/releases/15.3.rel1?ref_type=heads) and go to the **Linux hosted toolchains** section. If your machine's architecture is x86-64, open **x86_64 Linux hosted cross toolchains**, right-click the file `arm-gnu-toolchain-15.3.rel1-x86_64-arm-none-eabi.tar.xz` and select **Copy Link/URL**. If instead your machine's architecture is AArch64 (Arm64), open **aarch64 Linux hosted cross toolchains**, right-click the file `arm-gnu-toolchain-15.3.rel1-aarch64-arm-none-eabi.tar.xz` and select **Copy Link/URL**.
 
-2. Download the file, replacing `<URL>` with the link you just copied:
+2. Download the toolchain archive, replacing `<URL>` with the link you just copied:
 
    ```bash
    curl -LO <URL>
    ```
 
-3. Extract the file and move the extracted content to the specified directory:
+3. Extract the toolchain archive and move the extracted content to the installation directory:
 
    ```bash
    tar -xf arm-gnu-toolchain-15.3.rel1*.tar.xz
