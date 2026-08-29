@@ -9,9 +9,9 @@
 - [Linux](#linux)
   - [Setting up Ubuntu/Debian-based Linux Distros](#setting-up-ubuntudebian-based-linux-distros)
   - [Setting up Other Linux Distros](#setting-up-other-linux-distros)
-- [Setting up devkitPro](#setting-up-devkitpro)
-  - [Ubuntu/Debian-based Linux Distros](#ubuntudebian-based-linux-distros)
-  - [MSYS2 and Other Linux Distros](#msys2-and-other-linux-distros)
+- [Installing Arm GNU Toolchain](#installing-arm-gnu-toolchain)
+  - [Installing Arm GNU Toolchain on Linux](#installing-arm-gnu-toolchain-on-linux)
+  - [Installing Arm GNU Toolchain on MSYS2](#installing-arm-gnu-toolchain-on-msys2)
 
 ## Windows (MSYS2)
 
@@ -35,7 +35,7 @@ Install MSYS2 following the installation instructions [here](https://www.msys2.o
    pacman -S ninja git mingw-w64-x86_64-gcc mingw-w64-x86_64-python mingw-w64-x86_64-pkgconf mingw-w64-x86_64-libpng
    ```
 
-3. Proceed to [Setting up devkitPro](#setting-up-devkitpro).
+3. Proceed to [Installing Arm GNU Toolchain on MSYS2](#installing-arm-gnu-toolchain-on-msys2).
 
 ## Windows (WSL2)
 
@@ -65,7 +65,7 @@ Follow the instructions [here](https://learn.microsoft.com/windows/wsl/install).
    sudo apt install git gcc g++ ninja-build python3 pkg-config libpng-dev
    ```
 
-3. Proceed to [Setting up devkitPro](#setting-up-devkitpro).
+3. Proceed to [Installing Arm GNU Toolchain on Linux](#installing-arm-gnu-toolchain-on-linux).
 
 ### Setting up Other Linux Distros
 
