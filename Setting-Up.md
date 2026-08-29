@@ -75,7 +75,7 @@ The instructions for each distro are fairly similar. Follow the instructions at 
 
 ### Installing Arm GNU Toolchain on Linux
 
-1. Access the download page [here](https://gitlab.arm.com/tooling/gnu-toolchains-for-arm/-/tree/releases/15.3.rel1?ref_type=heads) and go to the **Linux hosted toolchains** section.
+1. Access the download page [here](https://gitlab.arm.com/tooling/gnu-toolchains-for-arm/-/tree/releases/15.3.rel1?ref_type=heads) and go to the **Linux hosted cross toolchains** section.
 
    - For x86-64 machines, open **x86_64 Linux hosted cross toolchains** and copy the link to `arm-gnu-toolchain-15.3.rel1-x86_64-arm-none-eabi.tar.xz`.
    - For AArch64 (Arm64) machines, open **aarch64 Linux hosted cross toolchains** and copy the link to `arm-gnu-toolchain-15.3.rel1-aarch64-arm-none-eabi.tar.xz`.
@@ -94,6 +94,27 @@ The instructions for each distro are fairly similar. Follow the instructions at 
    ```
 
 4. Add the toolchain binary directory to `PATH`:
+
+   ```bash
+   echo 'export PATH=/opt/arm-none-eabi-toolchain/bin:$PATH' >> ~/.bashrc
+   export PATH=/opt/arm-none-eabi-toolchain/bin:$PATH
+   ```
+
+### Installing Arm GNU Toolchain on MSYS2
+
+1. Access the download page [here](https://gitlab.arm.com/tooling/gnu-toolchains-for-arm/-/tree/releases/15.3.rel1?ref_type=heads) and go to the **Windows hosted cross toolchains** section.
+
+   - For 32-bit (i686) machines, open **Windows (mingw-w64-i686) hosted cross toolchains** and download `arm-gnu-toolchain-15.3.rel1-mingw-w64-i686-arm-none-eabi.zip`.
+
+   - For 64-bit (x86-64) machines, open **Windows (mingw-w64-x86_64) hosted cross toolchains** and download `arm-gnu-toolchain-15.3.rel1-mingw-w64-x86_64-arm-none-eabi.zip`.
+
+2. On **Explorer**, extract the archive you downloaded from the previous step. Back to the **MINGW64** terminal, move the extracted folder to the installation location. Assuming it was extracted to `Downloads`, replacing `<USER>` with your username:
+
+   ```bash
+   mv /c/Users/<USER>/Downloads/arm-gnu-toolchain-15.3.rel1-*-arm-none-eabi/ /opt/arm-none-eabi-toolchain/
+   ```
+
+3. Add the toolchain binary directory to `PATH`:
 
    ```bash
    echo 'export PATH=/opt/arm-none-eabi-toolchain/bin:$PATH' >> ~/.bashrc
