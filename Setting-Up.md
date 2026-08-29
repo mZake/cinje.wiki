@@ -75,22 +75,25 @@ The instructions for each distro are fairly similar. Follow the instructions at 
 
 ### Installing Arm GNU Toolchain on Linux
 
-1. Access the download page [here](https://gitlab.arm.com/tooling/gnu-toolchains-for-arm/-/tree/releases/15.3.rel1?ref_type=heads) and go to the **Linux hosted toolchains** section. If your machine's architecture is x86-64, open **x86_64 Linux hosted cross toolchains**, right-click the file `arm-gnu-toolchain-15.3.rel1-x86_64-arm-none-eabi.tar.xz` and select **Copy Link/URL**. If instead your machine's architecture is AArch64 (Arm64), open **aarch64 Linux hosted cross toolchains**, right-click the file `arm-gnu-toolchain-15.3.rel1-aarch64-arm-none-eabi.tar.xz` and select **Copy Link/URL**.
+1. Access the download page [here](https://gitlab.arm.com/tooling/gnu-toolchains-for-arm/-/tree/releases/15.3.rel1?ref_type=heads) and go to the **Linux hosted toolchains** section.
 
-2. Download the toolchain archive, replacing `<URL>` with the link you just copied:
+   - For x86-64 machines, open **x86_64 Linux hosted cross toolchains** and copy the link to `arm-gnu-toolchain-15.3.rel1-x86_64-arm-none-eabi.tar.xz`.
+   - For AArch64 (Arm64) machines, open **aarch64 Linux hosted cross toolchains** and copy the link to `arm-gnu-toolchain-15.3.rel1-aarch64-arm-none-eabi.tar.xz`.
+
+2. Download the archive, replacing `<URL>` with the link you got from the previous step:
 
    ```bash
    curl -LO <URL>
    ```
 
-3. Extract the toolchain archive and move the extracted content to the installation directory:
+3. Extract the archive and move the extracted directory to the installation location:
 
    ```bash
-   tar -xf arm-gnu-toolchain-15.3.rel1*.tar.xz
-   sudo mv arm-gnu-toolchain-15.3.rel1*/ /opt/arm-none-eabi-toolchain/
+   tar -xf arm-gnu-toolchain-15.3.rel1-*-arm-none-eabi.tar.xz
+   sudo mv arm-gnu-toolchain-15.3.rel1-*-arm-none-eabi/ /opt/arm-none-eabi-toolchain/
    ```
 
-4. Add the toolchain to `PATH`:
+4. Add the toolchain binary directory to `PATH`:
 
    ```bash
    echo 'export PATH=/opt/arm-none-eabi-toolchain/bin:$PATH' >> ~/.bashrc
