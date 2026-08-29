@@ -2,13 +2,13 @@
 
 - [Windows (MSYS2)](#windows-msys2)
   - [Installing MSYS2](#installing-msys2)
-  - [Setting up MSYS2](#setting-up-msys2)
+  - [Setting Up MSYS2](#setting-up-msys2)
 - [Windows (WSL2)](#windows-wsl2)
   - [Installing WSL2](#installing-wsl2)
-  - [Setting up WSL2](#setting-up-wsl2)
+  - [Setting Up WSL2](#setting-up-wsl2)
 - [Linux](#linux)
-  - [Setting up Ubuntu/Debian-based Linux Distros](#setting-up-ubuntudebian-based-linux-distros)
-  - [Setting up Other Linux Distros](#setting-up-other-linux-distros)
+  - [Setting Up Ubuntu/Debian-based Linux Distros](#setting-up-ubuntudebian-based-linux-distros)
+  - [Setting Up Other Linux Distros](#setting-up-other-linux-distros)
 - [Installing Arm GNU Toolchain](#installing-arm-gnu-toolchain)
   - [Installing Arm GNU Toolchain on Linux](#installing-arm-gnu-toolchain-on-linux)
   - [Installing Arm GNU Toolchain on MSYS2](#installing-arm-gnu-toolchain-on-msys2)
@@ -19,7 +19,7 @@
 
 Install MSYS2 following the installation instructions [here](https://www.msys2.org/). Choose the default installation folder and enable Start Menu shortcuts.
 
-### Setting up MSYS2
+### Setting Up MSYS2
 
 1. Open the **MSYS2 MINGW64** Start Menu shortcut. Before doing anything, sync the database to ensure repositories and packages are up-to-date:
 
@@ -43,7 +43,7 @@ Install MSYS2 following the installation instructions [here](https://www.msys2.o
 
 Follow the instructions [here](https://learn.microsoft.com/windows/wsl/install). It is recommended to choose the **Ubuntu** distro because it is generally more supported.
 
-### Setting up WSL2
+### Setting Up WSL2
 
 1. Open the Start Menu shortcut matching the choosen distro name, i.e. **Ubuntu** if you chose **Ubuntu**.
 
@@ -51,7 +51,7 @@ Follow the instructions [here](https://learn.microsoft.com/windows/wsl/install).
 
 ## Linux
 
-### Setting up Ubuntu/Debian-based Linux Distros
+### Setting Up Ubuntu/Debian-based Linux Distros
 
 1. Sync the database to ensure repositories and packages are up-to-date:
 
@@ -67,7 +67,7 @@ Follow the instructions [here](https://learn.microsoft.com/windows/wsl/install).
 
 3. Proceed to [Installing Arm GNU Toolchain on Linux](#installing-arm-gnu-toolchain-on-linux).
 
-### Setting up Other Linux Distros
+### Setting Up Other Linux Distros
 
 The instructions for each distro are fairly similar. Follow the instructions at [Setting up Ubuntu/Debian-based Linux Distros](#setting-up-ubuntudebian-based-linux-distros), adapting the commands and packages to your distro's native package manager.
 
