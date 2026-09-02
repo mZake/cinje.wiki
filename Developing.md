@@ -1,3 +1,9 @@
+## Adding Code
+
+C source files and headers go in the `src` and `include` directories, respectively. Source files must use the `.c` extension, while headers may use any extension, although using `.h` is highly recommended. GNU extensions are supported.
+
+Assembly source files go in the `asm` directory. They must comply with GNU assembler syntax and use the `.s` extension.
+
 ## Declaring Patches
 
 To declare patches, write a C++ program that includes the Patchbin library. Patchbin is a single-header library that provides a high-level API for declaring patches easily and safely. Although Patchbin is written in C++, its API was designed to be familiar to C programmers and requires no C++-specific knowledge.
