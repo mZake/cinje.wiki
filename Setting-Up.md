@@ -1,5 +1,3 @@
-# Setting Up
-
 ## Windows (MSYS2)
 
 ### Installing MSYS2
