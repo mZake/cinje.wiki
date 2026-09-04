@@ -1,17 +1,4 @@
-## Table of Contents
-
-- [Windows (MSYS2)](#windows-msys2)
-  - [Installing MSYS2](#installing-msys2)
-  - [Setting Up MSYS2](#setting-up-msys2)
-- [Windows (WSL2)](#windows-wsl2)
-  - [Installing WSL2](#installing-wsl2)
-  - [Setting Up WSL2](#setting-up-wsl2)
-- [Linux](#linux)
-  - [Setting Up Ubuntu/Debian-based Linux Distros](#setting-up-ubuntudebian-based-linux-distros)
-  - [Setting Up Other Linux Distros](#setting-up-other-linux-distros)
-- [Installing Arm GNU Toolchain](#installing-arm-gnu-toolchain)
-  - [Installing Arm GNU Toolchain on Linux](#installing-arm-gnu-toolchain-on-linux)
-  - [Installing Arm GNU Toolchain on MSYS2](#installing-arm-gnu-toolchain-on-msys2)
+# Setting Up
 
 ## Windows (MSYS2)
 
@@ -45,31 +32,34 @@ Follow the instructions [here](https://learn.microsoft.com/windows/wsl/install).
 
 ### Setting Up WSL2
 
-1. Open the Start Menu shortcut matching the choosen distro name, i.e. **Ubuntu** if you chose **Ubuntu**.
-
-2. Proceed to [Setting up Ubuntu/Debian-based Linux Distros](#setting-up-ubuntudebian-based-linux-distros) or [Setting up Other Linux Distros](#setting-up-other-linux-distros) accordingly to the distro you chose.
+Open the Start Menu shortcut matching the choosen distro name (i.e. **Ubuntu** if you chose **Ubuntu**) and follow the instructions for your distro at [Setting Up Linux](#setting-up-linux).
 
 ## Linux
 
-### Setting Up Ubuntu/Debian-based Linux Distros
+### Setting Up Linux
 
-1. Sync the database to ensure repositories and packages are up-to-date:
+If you are using **Ubuntu**, install the required packages by running:
 
-   ```bash
-   sudo apt update && sudo apt upgrade
-   ```
+```bash
+sudo apt install gcc g++ ninja-build python3 pkg-config libpng-dev
+```
 
-2. Install the required packages:
+If you are using **Fedora**, install the required packages by running:
 
-   ```bash
-   sudo apt install git gcc g++ ninja-build python3 pkg-config libpng-dev
-   ```
+```bash
+sudo dnf install gcc gcc-c++ ninja-build python3 pkgconf pkgconf-pkg-config libpng-devel
+```
 
-3. Proceed to [Installing Arm GNU Toolchain on Linux](#installing-arm-gnu-toolchain-on-linux).
+If you are using another distro, find and install the packages that provide the following programs and libraries:
 
-### Setting Up Other Linux Distros
+- `gcc`
+- `g++`
+- `ninja`
+- `python3`
+- `pkg-config`
+- `libpng-dev`
 
-The instructions for each distro are fairly similar. Follow the instructions at [Setting up Ubuntu/Debian-based Linux Distros](#setting-up-ubuntudebian-based-linux-distros), adapting the commands and packages to your distro's native package manager.
+After installing the packages, proceed to [Installing Arm GNU Toolchain on Linux](#installing-arm-gnu-toolchain-on-linux).
 
 ## Installing Arm GNU Toolchain
 
